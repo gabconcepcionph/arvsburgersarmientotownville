@@ -1,0 +1,43 @@
+TODO — Arvs Burger Landing Page
+Generated: 2026-05-26
+========================================
+
+CRITICAL (blocks launch)
+------------------------
+[ ] Fill in hours of operation in Contact section (line ~425)
+[ ] Fill in hours of operation in Footer (line ~528)
+[ ] Update openingHoursSpecification in JSON-LD with actual hours (line ~575)
+
+CONTENT (needs real copy or data)
+----------------------------------
+[ ] Menu prices are placeholders — verify and update actual prices
+[ ] Menu items are generic — verify with actual menu from restaurant
+[ ] Hours of operation not found — contact business for accurate hours
+
+IMAGES (files to source and drop into images/)
+-----------------------------------------------
+[ ] images/hero.jpg — exterior or ambiance photo (downloaded from Unsplash)
+[ ] images/about.jpg — interior or staff photo (downloaded from Unsplash)
+[ ] images/gallery/01.jpg through 06.jpg — 6 gallery photos (downloaded from Unsplash)
+
+SEO (complete before going live)
+---------------------------------
+[ ] Confirm og:locale matches target market (currently en_PH)
+[ ] Submit sitemap.xml to Google Search Console after deploy
+[ ] Validate JSON-LD at https://search.google.com/test/rich-results
+
+ALL DONE ✓ (no action needed)
+------------------------------
+[ ] Business name extracted and used throughout
+[ ] Address extracted from Yellow Pages
+[ ] Phone number extracted from Yellow Pages
+[ ] Rating extracted (4.4★ from 41 Google reviews)
+[ ] Facebook page linked
+[ ] Google Maps embed configured
+[ ] All sections created with semantic HTML
+[ ] Tailwind CSS configured with brand colors
+[ ] Responsive design implemented
+[ ] Preview banner included
+[ ] Mobile menu implemented
+[ ] Tab switching for menu implemented
+[ ] Smooth scroll for navigation implemented
